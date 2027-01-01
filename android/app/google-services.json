@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "968704013050",
+    "project_id": "psytalk-4f88d",
+    "storage_bucket": "psytalk-4f88d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:968704013050:android:1da3a5e755db8591b7cf43",
+        "android_client_info": {
+          "package_name": "com.idrcorner.task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADA9Q0t2iG-QAc7JXkCsKWSh8iAqr7kL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
